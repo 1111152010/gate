@@ -68,38 +68,37 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
-    # 443 优选域名（20 个三网优化核心池）
-    "mfa.gov.ua:443",
-    "saas.sin.fan:443",
-    "store.ubi.com:443",
-    "openai.com:443",
-    "cf.0sm.com:443",
-    "www.shopify.com:443",
-    "cf.877774.xyz:443",
-    "cdns.doon.eu.org:443",
-    "cdn.664667.xyz:443",
-    "www.nexusmods.com:443",
-    "cf.090227.xyz:443",
-    "cloudflare.182682.xyz:443",
-    "cf.licdn.top:443",
-    "freeyx.cloudflare88.eu.org:443",
-    "bestcf.onecf.eu.org:443",
-    "icook.tw:443",
-    "www.visa.com.sg:443",
-    "www.csgo.com:443",
-    "ip.sb:443",
-    "www.cloudflare-cn.com:443",
-    # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
-    "saas.sin.fan:8443",
-    "cf.090227.xyz:8443",
-    "cloudflare.182682.xyz:8443",
-    "cf.877774.xyz:8443",
-    "cf.0sm.com:8443",
-    "openai.com:8443",
-    "www.shopify.com:8443",
-    "www.visa.com.sg:8443",
-    "icook.tw:8443",
-    "ip.sb:8443",
+    # 443 优选域名
+    "packtpub.com:443",                        # US 联通优选 213ms
+    "www.bis.gov:443",                         # US 联通优选 229ms
+    "www.carousell.sg:443",                    # US 联通优选 230ms
+    "www.wto.org:443",                         # US 联通优选 232ms
+    "linkvertise.com:443",                     # US 联通优选 243ms
+    "www.vmware.com:443",                      # US 联通优选 246ms
+    "www.whoer.net:443",                       # HK 联通优选 251ms
+    "www.blibli.com:443",                      # US 联通优选 253ms
+    "sanctuarywealth.com:443",                 # US 联通优选 256ms
+    "www.npmjs.com:443",                       # US 联通优选 259ms
+    "hlevakha.gov.ua:443",                     # US 联通优选 275ms
+    "jquery.com:443",                          # US 联通优选 284ms
+    "99.co:443",                               # US 联通优选 288ms
+    "newsroom.avalara.com:443",                # US 联通优选 296ms
+    "mvnrepository.com:443",                   # US 联通优选 301ms
+    "investorrelations.medtronic.com:443",     # US 联通优选 308ms
+    "tinyurl.com:443",                         # US 联通优选 314ms
+    "moodle.org:443",                          # US 联通优选 323ms
+    "cloudflare.tv:443",                       # US 联通优选 327ms
+    "www.swowd.com:443",                       # IN 联通优选 331ms
+    "flightradar24.com:443",                   # US 联通优选 332ms
+    "www.udacity.com:443",                     # US 联通优选 337ms
+    "qoj.ac:443",                              # US 联通优选 350ms
+    "uptimerobot.com:443",                     # US 联通优选 355ms
+    "unpkg.com:443",                           # US 联通优选 357ms
+    "themeisle.com:443",                       # US 联通优选 362ms
+    "m.iyf.tv:443",                            # US 联通优选 390ms
+    "time.is:443",                             # US 联通优选 870ms
+    "cdnjs.com:443",                           # US 联通优选 1536ms
+    "syncfusion.com:443",                      # US 联通优选 1550ms
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
